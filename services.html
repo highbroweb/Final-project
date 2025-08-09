@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width-device-width,initial">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+<!--------------header------------------>
+<header class="header">
+    <a href="#"> <img src="./Images/logo.png" alt="logo"></a>
+    <div class="navMenu" id="navMenu">
+    <i class="bx bx-window-close" Onclick="closeMenu"/> 
+       <ul>
+        <li><a href="Index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+  <li><a href="Services.html">Services</a></li>
+          <li><a href="Portfolio.html">Portfolio</a></li>
+     <li><a href="Contact.html">Contact</a></li>    
+         </ul>
+    </div>
+      <i class="bx bx-menu" onclick="openMenu()"/>
+</header>
+
+<!---------sub header session ------------->
+<section class="sub-header" id="sub-header">
+       <h1><span>My</span> Services</h1>
+
+<!----------------services session------------>
+<section class="services" id="services">
+    <div class="text-title">
+        <h2>What I <span>Do?</span></h2>
+    </div>
+    <div class="services-content">
+        <div class="box">
+            <div class="icon">
+                <i class="bx bx-code"></i>
+            </div>
+            <h3>frontend development</h3>
+            <p>I'm a web developer and also an expect at graphics design</p>
+       <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="box">
+            <div class="icon">
+                <i class="bx bx-devices"></i>
+            </div>
+            <h3>UX/UI Design</h3>
+            <p>I'm a web developer and also an expect at graphics design</p>
+       <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="box">
+            <div class="icon">
+                <i class="bx bx-pen"></i>
+            </div>
+            <h3>Graphics Design</h3>
+            <p>I'm a web developer and also an expect at graphics design</p>
+       <a href="#" class="btn">Read More</a>
+        </div>
+    </div>
+</section>
+
+<section class="others">
+    <div class="sub-text-title">
+       <h2><span>other</span> services</h2> 
+    </div>
+    <div class="others-img">
+        <img src="./Images/boy.jpg" alt="">
+        <span class="circle-spin"></span>
+    </div>
+    <div class="others-text">
+        <h3><span>web development</span> training</h3>
+        <p>I'm a web developer and also an expect at graphics design</p>
+    </div>
+    <div>
+     <a href="" class="btn">Enrol now</a>
+    </div>
+</section>
+<!----------------footer------------------>
+<footer class="footer">
+    <div class="attribution">
+<p>Design with <i class="bx bx-heart"></i> By Ibrahim</p>     
+    </div>
+    <div class="move-up">
+      <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>  
+    </div>
+</footer>
+<!--Js for toggle menu -->
+<script>
+    var navMenu = document.getElementById("navMenu");
+    function openMenu() {
+        navMenu.style.right="0";
+    }
+    function closeMenu() {
+        navMenu.style.right="-200px";
+    }
+</script>
+</body>
+</html>

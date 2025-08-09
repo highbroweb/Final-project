@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width-device-width,initial">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+<!--------------header------------------>
+<header class="header">
+    <a href="#"> <img src="./Images/logo.png" alt="logo"></a>
+    <div class="navMenu" id="navMenu">
+    <i class="bx bx-window-close" Onclick="closeMenu"/> 
+       <ul>
+        <li><a href="Index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+  <li><a href="Services.html">Services</a></li>
+          <li><a href="Portfolio.html">Portfolio</a></li>
+     <li><a href="Contact.html">Contact</a></li>    
+         </ul>
+    </div>
+      <i class="bx bx-menu" onclick="openMenu()"/>
+</header>
+
+<!---------sub header session ------------->
+<section class="sub-header" id="sub-header">
+   <h1>Contact <span>Me!</span></h1>
+</section>
+
+<!----------------Contact Session---------->
+<section class="map">
+   
+</section>
+<section class="contact" id="contact">
+    <div class="contact-text">
+     <h4 class="dot">Whatever your project may be....</h4>
+        <p>As a design technologist, I'm skilled in the latest design and development techniques and i have a passion of creating unique and effective user experiences. let's talk about your specific needs and see how i can help</p>
+        <div class="list">
+       <li><a href="#">+2348140374982</a></li>
+       <li><a href="#">diekolagbolahanibrahim6@gmail.com</a></li>
+      <li><a href="#">Like, Share & Subscribe</a></li>
+        </div>
+        <div class="icons">
+<a href="#"><i class="bx bxl-facebook"></i></a>
+ <a href="#"><i class="bx bxl-twitter"></i></a>
+<a href="#"><i class="bx bxl-instagram-alt"></i></a>
+ <a href="#"><i class="bx bxl-youtube"></i></a>
+        </div>
+    </div>
+    <div class="contact-form">
+        <form action="">
+            <input type="name" placeholder="Your Name" required>
+             <input type="email" placeholder="your Email" required>
+              <input type="number" placeholder="Your Mobile Number" required>
+  <textarea name="" id="" cols="35" rows="10" placeholder="how can i help you" required></textarea>
+  <input type="submit" value="send message" class="submit">
+        </form>
+    </div>
+</section>
+
+<!----------------footer------------------>
+<footer class="footer">
+    <div class="attribution">
+<p>Design with <i class="bx bx-heart"></i> By Ibrahim</p>     
+    </div>
+    <div class="move-up">
+      <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>  
+    </div>
+</footer>
+<!--Js for toggle menu -->
+<script>
+    var navMenu = document.getElementById("navMenu");
+    function openMenu() {
+        navMenu.style.right="0";
+    }
+    function closeMenu() {
+        navMenu.style.right="-200px";
+    }
+</script>
+</body>
+</html>

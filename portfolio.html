@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width-device-width,initial">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+<!--------------header------------------>
+<header class="header">
+    <a href="#"> <img src="./Images/logo.png" alt="logo"></a>
+    <div class="navMenu" id="navMenu">
+    <i class="bx bx-window-close" Onclick="closeMenu"/> 
+       <ul>
+        <li><a href="Index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+  <li><a href="Services.html">Services</a></li>
+          <li><a href="Portfolio.html">Portfolio</a></li>
+     <li><a href="Contact.html">Contact</a></li>    
+         </ul>
+    </div>
+      <i class="bx bx-menu" onclick="openMenu()"/>
+</header>
+
+<!---------sub header session ------------->
+<section class="sub-header" id="sub-header">
+      <h1><span>Recent</span> project</h1>
+</section>
+
+<!----------------portfolio session----------->
+<section class="portfolio" id="portfolio">
+    <div class="sub-text-title">
+       <h2>Frontend development <span>Project</span></h2> 
+    </div>
+    <div class="portfolio-content">
+        <div class="row">
+         <img src="./Images/boy.jpg" alt="">
+        <div class="cover">
+            <h5>Visual Designs</h5>
+            <p>Lorem Ipsum dolor sit meet consectuter adipisicing </p>
+   <a><i href="#" class="bx bx-link-external"></i></a>
+        </div>    
+        </div>
+         <div class="row">
+         <img src="./Images/boy.jpg" alt="">
+        <div class="cover">
+            <h5>Visual Designs</h5>
+            <p>Lorem Ipsum dolor sit meet consectuter adipisicing </p>
+  <a><i href="#" class="bx bx-link-external"></i></a>
+        </div>    
+        </div>
+   </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+    <div class="sub-text-title">
+     <h2>UI/UX Design <span>Project</span></h2> 
+    </div>
+    <div class="portfolio-content">
+        <div class="row">
+         <img src="./Images/boy.jpg" alt="">
+        <div class="cover">
+            <h5>Visual Designs</h5>
+            <p>Lorem Ipsum dolor sit meet consectuter adipisicing </p>
+   <a><i href="#" class="bx bx-link-external"></i></a>
+        </div>    
+        </div>
+         <div class="row">
+         <img src="./Images/boy.jpg" alt="">
+        <div class="cover">
+            <h5>Visual Designs</h5>
+            <p>Lorem Ipsum dolor sit meet consectuter adipisicing </p>
+   <a><i href="#" class="bx bx-link-external"></i></a>
+        </div>    
+        </div>
+    </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+    <div class="sub-text-title">
+     <h2>Graphics Design <span>Project</span></h2> 
+    </div>
+    <div class="portfolio-content">
+        <div class="row">
+         <img src="./Images/boy.jpg" alt="">
+        <div class="cover">
+            <h5>Visual Designs</h5>
+            <p>Lorem Ipsum dolor sit meet consectuter adipisicing </p>
+   <a><i href="#" class="bx bx-link-external"></i></a>
+        </div>    
+        </div>
+         <div class="row">
+         <img src="./Images/boy.jpg" alt="">
+        <div class="cover">
+            <h5>Visual Designs</h5>
+            <p>Lorem Ipsum dolor sit meet consectuter adipisicing </p>
+   <a><i href="#" class="bx bx-link-external"></i></a>
+        </div>    
+        </div>
+    </div>
+</section>
+
+<!----------------footer------------------>
+<footer class="footer">
+    <div class="attribution">
+<p>Design with <i class="bx bx-heart"></i> By Ibrahim</p>     
+    </div>
+    <div class="move-up">
+      <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>  
+    </div>
+</footer>
+<!--Js for toggle menu -->
+<script>
+    var navMenu = document.getElementById("navMenu");
+    function openMenu() {
+        navMenu.style.right="0";
+    }
+    function closeMenu() {
+        navMenu.style.right="-200px";
+    }
+</script>
+</body>
+</html>
